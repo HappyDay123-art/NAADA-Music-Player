@@ -1,2 +1,2 @@
 # NAADA-Music-Player
-NAADA is an open source free modern minimalist Windows media player.
+NAADA is a free modern minimalist Windows media player.
